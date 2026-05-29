@@ -1,0 +1,362 @@
+🏒 Athletic Knit — HubSpot Top Priorities Project Plan
+CRM Optimization: Company Page, Zoom Integration & Dual Email Resolution
+
+📅 Plan Period: 4 Weeks
+📋 Version: 2.0
+📝 Created: May 26, 2026
+📋 Executive Summary
+This project plan addresses three of four top-priority HubSpot CRM pain points identified by Athletic Knit during a recorded requirements session. AK's sales team needs actionable customer intelligence at-a-glance when making calls — the current Company Page fails to surface overdue tasks, filter completed deals, or sort by priority. Additionally, the Zoom-HubSpot integration lacks customization, and customers with multiple email addresses create association failures across the CRM. The Outlook App topic (item #3) is excluded from this plan per AK direction.
+
+Company Page Filtering — Build a custom dashboard or Sales Workspace solution so reps instantly see open deals, overdue tasks, and call priorities for any customer
+Zoom Integration — Investigate and customize the Zoom App popup within HubSpot, coordinating with both Zoom and HubSpot developer support
+Dual Email Resolution — Establish processes and (where possible) automation to handle contacts with multiple or shared email addresses
+🔑 Key Context from Meeting
+Core User Need	"When I call this customer, what should I be talking about?"
+Current Pain	No filter for completed tasks, no sort by amount/date, overdue tasks hidden
+Prior CRM	Salesforce — had clickable customer page charts (referenced as ideal state)
+Total Estimated Effort	~130 hours across 3 projects (4-week parallel delivery)
+Email Issue Scope	Common enough in AK's customer base to require a systematic solution
+📅 4-Week Delivery Schedule · ~130 Total Hours
+W1: Configure
+& Audit
+W2: Build
+Automations
+W3: Build
+Dashboards
+W4: Test
+& Deploy
+W1
+W2
+W3
+W4
+Not Started
+In Progress
+Completed
+Blocked
+📊 Project Summary Matrix
+Project	Priority	Complexity	Est. Hours	Timeline
+1. Company Page Filtering	🔴 High	Medium	~45 hrs	4 weeks
+2. Zoom Integration	🟡 Medium	Medium	~42 hrs	4 weeks
+3. Dual Email Handling	🟡 Medium	Medium	~43 hrs	4 weeks
+Total			~130 hrs	4 weeks (parallel)
+4. Outlook App (EXCLUDED)	—	—	—	Deferred per AK direction
+🚫 Excluded: Outlook App Customization (Item #3)
+Per AK direction, the Outlook App tracking/logging issues are excluded from this project plan. For reference: tracking causes mass "cannot track" errors, HubSpot blames Outlook updates, and the suggestion to send all customer emails via HubSpot portal was rejected as impractical. This item may be revisited in a future engagement.
+
+1
+Company Page — Enhanced Deal & Task Visibility
+Weeks 1–4 · ~45 hours
+High Priority
+🎯 Objective
+Give AK sales reps a clear, actionable view of deals and tasks when preparing for a customer call, so they can immediately answer: "What should I be talking to this customer about?"
+
+From the meeting: "When I call this guy, what tasks should I be talking to him about, which deals should I be talking to him about?"
+
+🔍 Gaps to Close
+No completed task filter — reps see every task including long-completed ones with no way to hide them
+No deal sort — can't sort by amount, close date, or overdue status
+Overdue tasks invisible — buried in Activities tab with no highlighting; Overview tab doesn't surface them
+Reversed task sort order — future dates at top, overdue items buried at bottom
+Pagination — reps click through pages instead of seeing all deals at once
+Horizontal scrolling — too many columns with no way to preset the layout
+No preset filters — reps must manually configure every time they open a record
+Phase 1: Deal View Configuration
+Week 1 · 6 hrs
+
+Configure saved deal view filtered to open deals only
+Exclude Closed Won and Closed Lost stages from the Company Page deal list. Eliminates closed deals from 2022+ cluttering the view
+Powdr · 3 hrs
+📎
+
+Set default deal sort: close date (nearest first), then amount (highest first)
+Reps see the most urgent, highest-value deals at the top without any manual sorting
+Powdr · 1 hr
+📎
+
+Preset deal view columns: Deal Name, Amount, Close Date, Stage, Deal Owner
+Removes unnecessary columns — eliminates horizontal scrolling entirely
+Powdr · 1 hr
+📎
+
+Increase visible row count and remove pagination
+Reps see all relevant deals without clicking through pages
+Powdr · 1 hr
+📎
+Phase 2: Task View Configuration
+Week 1–2 · 8 hrs
+
+Configure task view to exclude completed tasks by default
+Directly fixes the #1 pain point — "there's no way to filter out completed tasks"
+Powdr · 3 hrs
+📎
+
+Correct task sort order: Overdue → Today → Upcoming
+Fixes reversed chronological issue — overdue January tasks surface at the top, not buried below June tasks
+Powdr · 1 hr
+📎
+
+Preset task view columns: Task Name, Due Date, Status, Associated Deal, Assigned To
+Clean layout with no horizontal scrolling
+Powdr · 1 hr
+📎
+
+Add overdue task visual indicator — flag or color-code tasks past due date
+Reps see at a glance how many overdue items exist for a customer
+Powdr · 3 hrs
+📎
+Phase 3: Call Prep Dashboard Build
+Week 2–3 · 20 hrs
+
+Build a Call Prep view on the Company Page
+Consolidates: contact info, open deals (sorted by amount/date), and task summary (overdue count + upcoming) — the "one-screen" answer to "what should I talk about?" without scrolling through multiple tabs
+Powdr · 10 hrs
+📎
+
+Add Overdue Tasks section at the top with count badge and red highlighting
+Directly fixes the invisible overdue tasks on the Overview tab — "there's a bunch of tasks from January that never got touched and those aren't highlighted at all"
+Powdr · 5 hrs
+📎
+
+Add quick-sort controls: toggle deal sort between Amount, Close Date, and Overdue
+Addresses "I can't even sort on amount" — preset defaults but also user-adjustable with one click
+Powdr · 3 hrs
+📎
+
+Set as the default view for all AK sales users
+Reps open a Company Page and immediately see the right view — no manual filter configuration required
+Powdr · 2 hrs
+📎
+Phase 4: Testing & Rollout
+Week 4 · 11 hrs
+
+UAT with 2–3 AK sales reps using real customer records
+Test with high-deal-count customers like the ones shown in the meeting. Validate: can reps immediately see what to talk about when preparing for a call?
+Powdr · 3 hrs
+📎
+
+Incorporate UAT feedback — adjust columns, sort defaults, or filter logic
+Fine-tune based on real rep feedback before rolling out to the full team
+Powdr · 3 hrs
+📎
+
+Deploy final configuration to all AK HubSpot users
+Push views, presets, and Call Prep dashboard to all sales users. Verify no disruption to existing workflows
+Powdr / AK Admin · 2 hrs
+📎
+
+Deliver walkthrough video showing the new views and what changed
+Short video covering: how to read the Call Prep view, how overdue highlighting works, how to use quick-sort controls
+Powdr · 2 hrs
+📎
+
+Collect post-deployment feedback and apply final adjustments
+Confirm reps can answer "what should I talk about?" from the new view. Apply any final tweaks
+Powdr · 1 hr
+📎
+📦 Deliverables
+Configured deal view: open deals only, sorted by close date/amount, clean column layout
+Configured task view: completed tasks hidden, overdue-first sort, visual overdue indicators
+Call Prep dashboard: one-screen view with deals, tasks, overdue count, and quick-sort controls
+Default view preset for all AK sales users (no manual config needed)
+Training walkthrough video
+2-week post-deployment feedback summary
+🚨 Risks & Mitigations
+Portal-level view presets affect all users — Powdr will stage changes in a test environment and validate with AK admin before deploying to the full team
+Call Prep dashboard implementation path — If a CRM UI Extension is the best fit, Powdr will build using HubSpot's React-based CRM Extension SDK and handle developer account setup as part of the engagement
+✅ Success Criteria
+Reps can see open deals sorted by amount or close date in under 2 seconds
+Completed tasks are hidden by default; overdue tasks are visually highlighted
+No horizontal scrolling required to see key deal information
+Reps report they can answer "what should I talk about?" from the new view
+Pagination eliminated — all relevant records visible at once
+2
+Zoom Integration Customization
+Weeks 1–4 · ~42 hours
+Medium Priority
+🎯 Objective
+Customize the Zoom App experience within HubSpot so AK can control what information is displayed and captured during Zoom calls initiated from HubSpot.
+
+🔍 Gaps to Close
+Zoom popup doesn't show relevant CRM data — reps can't see deal info or contact history during calls
+No control over data surfaced in meetings — the integration uses default fields that don't match AK's workflow
+Post-meeting data capture is incomplete — meeting notes and recordings aren't consistently logged to the correct HubSpot records
+Phase 1: Requirements Capture & Integration Audit
+Week 1 · 10 hrs
+
+Conduct requirements session with AK
+Document what the Zoom popup currently shows, what AK wants displayed during calls, and what data should be captured post-meeting. Screen-share walkthrough of current experience vs. desired state
+Powdr · 4 hrs
+📎
+
+Audit current Zoom-HubSpot integration configuration
+Map all settings, data flows, and available customization options. Document every configurable field and toggle in the integration
+Powdr · 4 hrs
+📎
+
+Review Zoom Marketplace SDK and API documentation
+Identify the available hooks for custom meeting apps and CRM data surfacing. Map the build path for customizations beyond native config
+Powdr · 2 hrs
+📎
+Phase 2: Configuration & Custom Build
+Week 2–3 · 24 hrs
+
+Apply native configuration changes to the Zoom-HubSpot integration
+Maximize what can be solved through settings before custom development — configure data fields, display options, and logging preferences based on AK's requirements
+Powdr · 5 hrs
+📎
+
+Build custom Zoom App to surface AK-specified CRM data in the meeting sidebar
+React-based Zoom App pulling contact info, open deals, and recent activity from HubSpot API. Displayed in the Zoom sidebar so reps have full context during calls
+Powdr · 12 hrs
+📎
+
+Configure post-meeting data capture
+Meeting recordings, transcripts, and notes auto-logged to the correct HubSpot contact and deal records. Ensures meeting outcomes are automatically associated in the CRM
+Powdr · 5 hrs
+📎
+
+Register and submit custom Zoom App to Zoom Marketplace
+Powdr handles the developer registration and submission process for AK's account
+Powdr · 2 hrs
+📎
+Phase 3: Testing & Deployment
+Week 4 · 8 hrs
+
+Test the custom Zoom App in sandbox environment
+Validate CRM data accuracy, meeting logging, and confirm no disruption to existing call workflows. Test with real AK customer records
+Powdr · 3 hrs
+📎
+
+UAT with AK reps — verify meeting experience meets requirements
+Reps confirm: CRM data is visible during calls, post-meeting data is captured correctly, and the experience improves their workflow
+Powdr · 2 hrs
+📎
+
+Incorporate feedback and apply final adjustments
+Fine-tune data fields, layout, and logging based on UAT feedback
+Powdr · 2 hrs
+📎
+
+Deploy to all AK Zoom + HubSpot users and deliver walkthrough
+Roll out to all users. Provide walkthrough of the new Zoom meeting experience
+Powdr · 1 hr
+📎
+📦 Deliverables
+Requirements document from AK session
+Native Zoom-HubSpot integration configuration (optimized settings)
+Custom Zoom App surfacing CRM data in the meeting sidebar
+Post-meeting auto-logging to HubSpot contacts and deals
+Training walkthrough for all reps
+🚨 Risks & Mitigations
+Zoom Marketplace app review timeline — Powdr will submit the app early in Phase 2 to avoid deployment delays
+AK's specific requirements not yet detailed — the Phase 1 requirements session captures these before any build work begins, ensuring accurate scoping
+✅ Success Criteria
+Reps can see relevant CRM data (contact info, open deals, recent activity) during Zoom calls
+Meeting recordings and notes are automatically logged to the correct HubSpot records
+No disruption to existing meeting recording or CRM logging workflows
+3
+Customers with Dual / Shared Email Addresses
+Weeks 1–4 · ~43 hours
+Medium Priority
+🎯 Objective
+Implement a systematic solution for handling contacts who use multiple email addresses or share a group email address, ensuring deals and communications are correctly associated in HubSpot.
+
+From the meeting: "Thomas emailed me, but in HubSpot, he's known as sales@athleticknit.com, so I need to search 'sales' and associate him with that."
+
+🔍 Gaps to Close
+Alternate emails not searchable — reps can't find contacts by their secondary email when associating deals
+Shared group emails can't be assigned to multiple contacts — orders@company.com used by two people creates association conflicts
+Manual workarounds waste time — reps must remember primary emails to find the right contact
+No standardized process — each rep handles dual-email situations differently, leading to inconsistent data
+Phase 1: Data Audit & Contact Cleanup
+Week 1 · 10 hrs
+
+Run HubSpot report to identify all contacts with alternate email fields populated
+Quantify the scope: total affected contacts, grouped by company, with the most impacted accounts flagged for priority cleanup
+Powdr · 3 hrs
+📎
+
+Categorize each case: personal dual-email vs. shared group email
+Classify: (A) one person with two personal emails, (B) shared group email like orders@ used by multiple people. Each gets a different solution
+Powdr · 2 hrs
+📎
+
+Create "Order Desk" group contacts for all identified shared email addresses
+For all shared emails (orders@, sales@, etc.): create generic contacts, set primary email, cross-associate with individual contacts at those companies. Immediate fix — reps can now find the right contact
+Powdr · 5 hrs
+📎
+Phase 2: Workflow Automation Build
+Week 2–3 · 22 hrs
+
+Build workflow to auto-associate emails from alternate addresses
+HubSpot workflow that automatically links incoming emails from alternate addresses to the correct contact record. Emails from thomas@company.com auto-link to the contact known as sales@company.com
+Powdr · 7 hrs
+📎
+
+Build custom coded action to make alternate emails searchable in the deal association picker
+Reps can search by any email address when associating a contact to a deal — directly closes the #1 gap. Custom coded workflow action using HubSpot API
+Powdr · 10 hrs
+📎
+
+Configure auto-detection for new dual-email contacts
+When a new contact is created with an email matching an existing contact's alternate, surface a notification to the rep to merge or cross-associate. Prevents new cases from going unnoticed
+Powdr · 5 hrs
+📎
+Phase 3: SOP, Training & Deployment
+Week 4 · 11 hrs
+
+Write the Standard Operating Procedure (SOP) for dual-email handling
+Document: how to handle dual-email contacts, when to use "Order Desk" contacts, naming conventions, and association rules. Quick-reference guide for daily use
+Powdr · 4 hrs
+📎
+
+Deploy all workflow automations and validate with real AK contact records
+Test with known dual-email contacts before full rollout. Confirm auto-association and search enhancement work correctly
+Powdr · 3 hrs
+📎
+
+Train all AK reps on the new SOP and automated workflows
+Walk through: how to handle dual-email situations, how the automated workflows work, and how to use "Order Desk" contacts. Provide quick-reference card
+Powdr · 2 hrs
+📎
+
+Deliver 30-day monitoring plan
+Document how to spot new dual-email situations and apply the pattern. Ensures the solution stays current as new contacts are added
+Powdr · 2 hrs
+📎
+📦 Deliverables
+Data audit: count and categorization of all affected contacts
+"Order Desk" group contacts created and cross-associated for all shared emails
+Automated email association workflow (alternate → primary contact)
+Custom search enhancement for deal association picker
+Auto-detection workflow for new dual-email contacts
+Standard Operating Procedure (SOP) and quick-reference card
+Rep training session
+30-day monitoring plan
+🚨 Risks & Mitigations
+Custom coded workflow actions require HubSpot Operations Hub — Powdr will confirm AK's license tier in Week 1 and scope an alternative API-based approach if needed
+Shared email contacts can create ambiguity about who is communicating — the "Order Desk" pattern combined with automated cross-association minimizes this to edge cases only
+✅ Success Criteria
+All known shared email addresses have corresponding "Order Desk" group contacts
+Reps can search by any email address (primary or alternate) when associating contacts to deals
+Incoming emails from alternate addresses are automatically linked to the correct contact
+SOP documented, distributed, and adopted by all reps
+Misassociated deals/emails reduced by 80%+ within 30 days
+🚩 Key Milestones & Delivery Schedule
+Week	Milestone	Deliverable
+W1	Views Configured & Data Audited	Deal/task views live (Project 1 Phases 1–2); dual-email audit complete + group contacts created (Project 3 Phase 1); Zoom requirements captured (Project 2 Phase 1)
+W2–3	Dashboards & Automations Built	Call Prep dashboard built (Project 1 Phase 3); Zoom custom app built (Project 2 Phase 2); email workflows + search enhancement built (Project 3 Phase 2)
+W4	All Projects Deployed	UAT complete, all solutions deployed to AK users, training walkthroughs delivered, SOPs distributed
+🎙️ Meeting Transcript Reference
+Key quotes and timestamps from the recorded AK requirements session:
+
+Company Page (0:00–7:30)	"I can't eliminate completed tasks. I can't do it at all. There's no way to filter out completed tasks."
+Dashboard Goal (6:48)	"When I call this guy, what tasks should I be talking to him about, which deals should I be talking to him about?"
+Salesforce Comparison (0:38)	"It was nice in Salesforce. You had this chart on the customer page — you could click on it and it would list everything."
+Task Sort Issues (3:29)	"It's showing June tasks at the top. And down here are the May and April ones. Why would those be in reverse?"
+Overdue Tasks (6:27)	"There's a bunch of tasks from January that never got touched. And those aren't highlighted at all."
+Dual Email (25:51)	"When I'm creating a deal and I want to associate a contact, I can't associate based on his alternative email."
+Shared Email (33:08)	"They have two people both using orders@. So we'd have one contact and call it 'Order Desk.'"
+📋 Athletic Knit — HubSpot Top Priorities Project Plan | Prepared by Powdr
+
+Document Version 2.0 | Updated May 26, 2026

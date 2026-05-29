@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏒 Athletic Knit — HubSpot Top Priorities Project Plan</title>
+    <style>
+        :root {
+            --primary: #1e40af;
+            --accent: #22c55e;
+            --dark: #111827;
+            --gray: #64748b;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0f2fe 100%);
+            color: #1e2937;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: white;
+            border-radius: 16px;
+            padding: 35px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 1px solid #e2e8f0;
+        }
+        .title {
+            font-size: 2.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .badge {
+            background: #22c55e;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+        .meta {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+            font-size: 1.05rem;
+        }
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 4px solid var(--accent);
+        }
+        .project-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 25px;
+            background: white;
+        }
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f1f5f9;
+            margin-bottom: 20px;
+        }
+        .priority-high { background: #ef4444; color: white; }
+        .priority-med { background: #eab308; color: white; }
+        .pill {
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th {
+            background: var(--primary);
+            color: white;
+            padding: 16px;
+            text-align: left;
+        }
+        td {
+            padding: 16px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .phase {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border-left: 5px solid var(--accent);
+        }
+        .deliverables {
+            background: #f0fdf4;
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #86efac;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+        h3 { margin: 20px 0 12px 0; color: var(--primary); }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div class="title">
+                🏒 Athletic Knit — HubSpot Top Priorities Project Plan
+            </div>
+            <div style="margin-top: 10px; font-size: 1.3rem; color: #334155;">
+                CRM Optimization: Company Page, Zoom Integration & Dual Email Resolution
+            </div>
+            <div class="meta">
+                <div><strong>📅 Plan Period:</strong> 4 Weeks</div>
+                <div><strong>📋 Version:</strong> 2.0</div>
+                <div><strong>📝 Created:</strong> May 26, 2026</div>
+            </div>
+        </header>
+
+        <!-- Executive Summary -->
+        <div class="section">
+            <h2 class="section-title">Executive Summary</h2>
+            <p>This project plan addresses three of four top-priority HubSpot CRM pain points identified by Athletic Knit during a recorded requirements session. AK's sales team needs actionable customer intelligence at-a-glance when making calls — the current Company Page fails to surface overdue tasks, filter completed deals, or sort by priority. Additionally, the Zoom-HubSpot integration lacks customization, and customers with multiple email addresses create association failures across the CRM.</p>
+            <p><strong>The Outlook App topic (item #3) is excluded from this plan per AK direction.</strong></p>
+        </div>
+
+        <!-- Key Context -->
+        <div class="section">
+            <h2 class="section-title">🔑 Key Context from Meeting</h2>
+            <p><strong>Core User Need:</strong> "When I call this customer, what should I be talking about?"</p>
+            <p><strong>Current Pain:</strong> No filter for completed tasks, no sort by amount/date, overdue tasks hidden</p>
+            <p><strong>Prior CRM:</strong> Salesforce — had clickable customer page charts (ideal state)</p>
+            <p><strong>Total Estimated Effort:</strong> ~130 hours across 3 projects (4-week parallel delivery)</p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="section">
+            <h2 class="section-title">📅 4-Week Delivery Schedule</h2>
+            <p><strong>W1: Configure & Audit</strong> | <strong>W2: Build Automations</strong> | <strong>W3: Build Dashboards</strong> | <strong>W4: Test & Deploy</strong></p>
+        </div>
+
+        <!-- Project Summary Matrix -->
+        <div class="section">
+            <h2 class="section-title">📊 Project Summary Matrix</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Priority</th>
+                        <th>Complexity</th>
+                        <th>Est. Hours</th>
+                        <th>Timeline</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. Company Page Filtering</strong></td>
+                        <td><span class="pill priority-high">High</span></td>
+                        <td>Medium</td>
+                        <td>~45 hrs</td>
+                        <td>4 weeks</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. Zoom Integration</strong></td>
+                        <td><span class="pill priority-med">Medium</span></td>
+                        <td>Medium</td>
+                        <td>~42 hrs</td>
+                        <td>4 weeks</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. Dual Email Handling</strong></td>
+                        <td><span class="pill priority-med">Medium</span></td>
+                        <td>Medium</td>
+                        <td>~43 hrs</td>
+                        <td>4 weeks</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p><strong>4. Outlook App (EXCLUDED)</strong> — Deferred per AK direction</p>
+        </div>
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <div class="project-header">
+                <h2>1. Company Page — Enhanced Deal & Task Visibility</h2>
+                <span class="pill priority-high">High Priority • ~45 hours</span>
+            </div>
+            <p><strong>Objective:</strong> Give AK sales reps a clear, actionable view of deals and tasks when preparing for a customer call.</p>
+            
+            <h3>Phase 1: Deal View Configuration (Week 1 • 6 hrs)</h3>
+            <div class="phase">
+                • Configure saved deal view filtered to open deals only<br>
+                • Set default deal sort: close date then amount<br>
+                • Preset deal view columns<br>
+                • Increase visible row count and remove pagination
+            </div>
+
+            <h3>Phase 2: Task View Configuration (Week 1–2 • 8 hrs)</h3>
+            <div class="phase">
+                • Configure task view to exclude completed tasks<br>
+                • Correct task sort order: Overdue → Today → Upcoming<br>
+                • Preset task view columns<br>
+                • Add overdue task visual indicator
+            </div>
+
+            <h3>Phase 3: Call Prep Dashboard Build (Week 2–3 • 20 hrs)</h3>
+            <div class="phase">
+                • Build a Call Prep view on the Company Page<br>
+                • Add Overdue Tasks section with count badge<br>
+                • Add quick-sort controls<br>
+                • Set as default view for all AK sales users
+            </div>
+
+            <h3>Phase 4: Testing & Rollout (Week 4 • 11 hrs)</h3>
+            <div class="phase">
+                • UAT with sales reps<br>
+                • Incorporate feedback<br>
+                • Deploy to all users<br>
+                • Deliver walkthrough video
+            </div>
+
+            <div class="deliverables">
+                <strong>📦 Deliverables:</strong><br>
+                Configured deal & task views, Call Prep dashboard, Training video, Post-deployment feedback
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <div class="project-header">
+                <h2>2. Zoom Integration Customization</h2>
+                <span class="pill priority-med">Medium Priority • ~42 hours</span>
+            </div>
+            <p><strong>Objective:</strong> Customize the Zoom App experience within HubSpot.</p>
+            
+            <h3>Phase 1: Requirements & Audit (Week 1 • 10 hrs)</h3>
+            <div class="phase">
+                • Requirements session with AK<br>
+                • Audit current integration<br>
+                • Review Zoom Marketplace SDK
+            </div>
+
+            <h3>Phase 2: Configuration & Build (Week 2–3 • 24 hrs)</h3>
+            <div class="phase">
+                • Native configuration changes<br>
+                • Build custom Zoom App<br>
+                • Configure post-meeting data capture<br>
+                • Submit to Zoom Marketplace
+            </div>
+
+            <h3>Phase 3: Testing & Deployment (Week 4 • 8 hrs)</h3>
+            <div class="phase">
+                • Sandbox testing<br>
+                • UAT with reps<br>
+                • Final deployment & training
+            </div>
+
+            <div class="deliverables">
+                <strong>📦 Deliverables:</strong><br>
+                Custom Zoom App, Optimized integration, Auto-logging setup, Training walkthrough
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <div class="project-header">
+                <h2>3. Customers with Dual / Shared Email Addresses</h2>
+                <span class="pill priority-med">Medium Priority • ~43 hours</span>
+            </div>
+            <p><strong>Objective:</strong> Implement systematic solution for contacts with multiple or shared emails.</p>
+            
+            <h3>Phase 1: Data Audit & Cleanup (Week 1 • 10 hrs)</h3>
+            <div class="phase">
+                • Run report on alternate emails<br>
+                • Categorize cases<br>
+                • Create "Order Desk" group contacts
+            </div>
+
+            <h3>Phase 2: Workflow Automation (Week 2–3 • 22 hrs)</h3>
+            <div class="phase">
+                • Auto-associate emails from alternate addresses<br>
+                • Custom search enhancement<br>
+                • Auto-detection for new dual-email contacts
+            </div>
+
+            <h3>Phase 3: SOP & Training (Week 4 • 11 hrs)</h3>
+            <div class="phase">
+                • Write SOP<br>
+                • Deploy workflows<br>
+                • Train reps<br>
+                • 30-day monitoring plan
+            </div>
+
+            <div class="deliverables">
+                <strong>📦 Deliverables:</strong><br>
+                Data audit, "Order Desk" contacts, Automated workflows, SOP, Training session
+            </div>
+        </div>
+
+        <!-- Milestones -->
+        <div class="section">
+            <h2 class="section-title">🚩 Key Milestones & Delivery Schedule</h2>
+            <ul style="padding-left: 20px; line-height: 2;">
+                <li><strong>Week 1:</strong> Views Configured & Data Audited</li>
+                <li><strong>Week 2–3:</strong> Dashboards & Automations Built</li>
+                <li><strong>Week 4:</strong> All Projects Deployed + Training</li>
+            </ul>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p><strong>Athletic Knit — HubSpot Top Priorities Project Plan</strong></p>
+            <p>Version 2.0 | Updated May 26, 2026 | Prepared by Powdr</p>
+        </footer>
+
+    </div>
+</body>
+</html>
